@@ -6,7 +6,7 @@ window.PORTAL = {
   "noProyek": "GE/PNW/2026/11/012",
   "pemilik": "Bapak Agung Purwadi",
   "lokasi": "Duyungan, Sidoharjo, Kab. Sragen, Jawa Tengah",
-  "totalUnduh": "35,6 MB",
+  "totalUnduh": "35,8 MB",
   "statusList": [
    [
     "Gambar kerja",
@@ -18,7 +18,7 @@ window.PORTAL = {
    ],
    [
     "Dokumen",
-    "7 dokumen"
+    "8 dokumen"
    ],
    [
     "Revisi",
@@ -772,7 +772,7 @@ window.PORTAL = {
   },
   {
    "kode": "RAB TERAKHIR",
-   "judul": "RAB Revisi 2 terakhir: gudang 18 x 60 m + kantor (29-11)",
+   "judul": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 %",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
    "ukuran": "235 KB",
@@ -786,6 +786,26 @@ window.PORTAL = {
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-7.webp",
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-8.webp",
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-9.webp"
+   ],
+   "n": 9,
+   "lipat": ""
+  },
+  {
+   "kode": "RAB TERAKHIR",
+   "judul": "RAB Revisi 2 terakhir (29-11), tanpa margin (biaya langsung)",
+   "ket": "Isi sama dengan RAB terakhir; harga satuan dan total = biaya langsung, belum termasuk biaya umum & keuntungan 10 %",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung-.pdf",
+   "ukuran": "235 KB",
+   "pages": [
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--1.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--2.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--3.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--4.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--5.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--6.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--7.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--8.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung--9.webp"
    ],
    "n": 9,
    "lipat": ""
@@ -949,7 +969,7 @@ window.PORTAL = {
   },
   {
    "grup": "RAB",
-   "nama": "RAB Revisi 2 terakhir (29-11) — PDF",
+   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — PDF",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
    "tipe": "PDF",
@@ -960,12 +980,34 @@ window.PORTAL = {
   },
   {
    "grup": "RAB",
-   "nama": "RAB Revisi 2 terakhir (29-11) — Excel berformula",
+   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — Excel berformula",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.xlsx",
    "tipe": "XLSX",
    "ukuran": "24 KB",
    "bytes": 24445,
+   "cepat": false,
+   "lipat": ""
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB Revisi 2 terakhir (29-11), tanpa margin — PDF",
+   "ket": "Isi sama dengan RAB terakhir; harga satuan dan total = biaya langsung, belum termasuk biaya umum & keuntungan 10 %",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung-.pdf",
+   "tipe": "PDF",
+   "ukuran": "235 KB",
+   "bytes": 240314,
+   "cepat": true,
+   "lipat": ""
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB Revisi 2 terakhir (29-11), tanpa margin — Excel berformula",
+   "ket": "Isi sama dengan RAB terakhir; harga satuan dan total = biaya langsung, belum termasuk biaya umum & keuntungan 10 %",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-tanpa-margin-biaya-langsung-.xlsx",
+   "tipe": "XLSX",
+   "ukuran": "24 KB",
+   "bytes": 24536,
    "cepat": false,
    "lipat": ""
   },
