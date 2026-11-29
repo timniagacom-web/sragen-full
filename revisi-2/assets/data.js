@@ -119,7 +119,7 @@ window.PORTAL = {
    "Crane dipisah dengan kolom baja sendiri, dipasang setelah 4 tahap; pedestal dan angkurnya dibuat di Tahap 2 sebelum cor lantai.",
    "Revisi 2.1 (sinkron RAB 29-11): rafter IWF 250, galvalum 0,30, dinding batako ekspos, lantai & cor jalan 15 cm, sloof 150 × 200, talang 1,2 mm, pagar 2 m, pintu 6 × 4 m, bekisting batako tertinggal.",
    "Pembangunan dibagi 4 tahap; lembar T-101 s.d. T-104 dan kolom TAHAP di setiap kop gambar.",
-   "Dokumen: gambar kerja A3 Revisi 2.1 (55 lembar), STR-01 Revisi 2.1, RAB terakhir (29-11). Model BIM, model 3D per tahap dan video masih ilustrasi Revisi 2."
+   "Dokumen: gambar kerja A3 Revisi 2.1 (55 lembar), STR-01 Revisi 2.1, RAB terakhir (29-11). model 3D per tahap dan video tahapan Revisi 2.1. Model BIM (IFC) masih Revisi 2."
   ],
   "catatanUnduhan": "Gambar berstatus koordinasi: dimensi dalam mm, elevasi dalam m terhadap ±0,000 (lantai workshop). Jangan mengukur dari gambar — baca bersama G-001 dan STR-01."
  },

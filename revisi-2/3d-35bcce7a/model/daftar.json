@@ -12,40 +12,32 @@
   "nama": "Lantai kerja",
   "warna": "#d3cdbb",
   "tahap": 1,
-  "segitiga": 432,
-  "kb": 8
+  "segitiga": 336,
+  "kb": 7
  },
  {
   "id": "telapak",
   "nama": "Telapak (cakar ayam)",
   "warna": "#a39a88",
   "tahap": 1,
-  "segitiga": 432,
-  "kb": 8
+  "segitiga": 312,
+  "kb": 6
  },
  {
   "id": "pedestal",
   "nama": "Pedestal",
   "warna": "#85735a",
   "tahap": 1,
-  "segitiga": 504,
-  "kb": 10
+  "segitiga": 312,
+  "kb": 6
  },
  {
   "id": "besi1",
   "nama": "Tulangan pondasi, stek dan dowel",
   "warna": "#d9481f",
   "tahap": 1,
-  "segitiga": 67936,
-  "kb": 1269
- },
- {
-  "id": "angkur",
-  "nama": "Angkur pondasi crane",
-  "warna": "#2f5fb0",
-  "tahap": 1,
-  "segitiga": 4224,
-  "kb": 69
+  "segitiga": 59520,
+  "kb": 1110
  },
  {
   "id": "batukali",
@@ -89,11 +81,43 @@
  },
  {
   "id": "lantai",
-  "nama": "Lantai gudang 20 cm",
+  "nama": "Lantai gudang 15 cm",
   "warna": "#c3c6c5",
   "tahap": 2,
   "segitiga": 840,
   "kb": 15
+ },
+ {
+  "id": "besi12",
+  "nama": "Tulangan pondasi crane & kolom dinding",
+  "warna": "#d9481f",
+  "tahap": 2,
+  "segitiga": 8416,
+  "kb": 160
+ },
+ {
+  "id": "telapak2",
+  "nama": "Telapak crane & kolom dinding",
+  "warna": "#a39a88",
+  "tahap": 2,
+  "segitiga": 216,
+  "kb": 5
+ },
+ {
+  "id": "pedestal2",
+  "nama": "Pedestal crane & kolom dinding",
+  "warna": "#85735a",
+  "tahap": 2,
+  "segitiga": 192,
+  "kb": 4
+ },
+ {
+  "id": "angkur2",
+  "nama": "Angkur pondasi crane",
+  "warna": "#2f5fb0",
+  "tahap": 2,
+  "segitiga": 4224,
+  "kb": 69
  },
  {
   "id": "jalan",
@@ -113,18 +137,18 @@
  },
  {
   "id": "balok",
-  "nama": "Balok kepala kolom dan lintel",
+  "nama": "Balok kepala kolom, lintel dan ambang",
   "warna": "#7e8a94",
   "tahap": 2,
-  "segitiga": 36,
+  "segitiga": 48,
   "kb": 2
  },
  {
   "id": "dinding",
-  "nama": "Dinding bata",
+  "nama": "Dinding batako",
   "warna": "#ece6d8",
   "tahap": 2,
-  "segitiga": 1476,
+  "segitiga": 1500,
   "kb": 26
  },
  {
@@ -132,8 +156,8 @@
   "nama": "Ring balok dan kolom praktis",
   "warna": "#a8a398",
   "tahap": 2,
-  "segitiga": 552,
-  "kb": 10
+  "segitiga": 564,
+  "kb": 11
  },
  {
   "id": "kisi",
@@ -241,11 +265,11 @@
  },
  {
   "id": "penunjang",
-  "nama": "Kantor, mushola, toilet, pos jaga",
+  "nama": "Kantor, mushola, tempat wudhu",
   "warna": "#e3d6bd",
   "tahap": 4,
-  "segitiga": 1680,
-  "kb": 29
+  "segitiga": 1092,
+  "kb": 19
  },
  {
   "id": "atappen",
@@ -268,8 +292,8 @@
   "nama": "Sanitair dan air",
   "warna": "#2f9fd0",
   "tahap": 4,
-  "segitiga": 2144,
-  "kb": 36
+  "segitiga": 2060,
+  "kb": 34
  },
  {
   "id": "halaman",
@@ -302,6 +326,14 @@
   "tahap": 5,
   "segitiga": 3248,
   "kb": 53
+ },
+ {
+  "id": "susul",
+  "nama": "Pos jaga & KM (menyusul)",
+  "warna": "#e3d6bd",
+  "tahap": 5,
+  "segitiga": 672,
+  "kb": 12
  },
  {
   "id": "mesin",

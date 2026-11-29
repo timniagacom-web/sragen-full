@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>3D 4 Tahap · Gudang Sragen Revisi 2</title>
+<title>3D 4 Tahap · Gudang Sragen Revisi 2.1</title>
 <link rel="icon" href="data:,">
 <style>
   :root{--navy:#0e2642;--biru:#1f5fa8;--garis:#d5e0ea;--nav:64px}
@@ -66,7 +66,7 @@
 <div id="tanda"></div>
 <header class="kotak">
   <a id="beranda" href="./">← Video dan produk lain</a>
-  <h1>Gudang / Workshop Sragen · 3D Revisi 2 · 4 tahap pengerjaan</h1>
+  <h1>Gudang / Workshop Sragen · 3D Revisi 2.1 · 4 tahap pengerjaan</h1>
   <div id="tahap" role="group" aria-label="Tahap pengerjaan">
     <button data-tahap="1" style="--w:#b4562c" title="Tahap 1">1</button>
     <button data-tahap="2" style="--w:#2f7ed8" title="Tahap 2">2</button>
@@ -100,24 +100,24 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 
-const VERSI = '2';
+const VERSI = '2.1';
 const WARNA_TAHAP = {1:'#b4562c',2:'#2f7ed8',3:'#e6a117',4:'#2e9e5b',5:'#9b7bb8',0:'#3f8f6b'};
 const TAHAP = {
-  1:{judul:'Tahap 1 · Persiapan, pondasi dan timbunan',isi:['Pengukuran, bouwplank, pengeringan sawah','Pondasi telapak (cakar ayam), pedestal, stek kolom dan dowel','Pondasi batu kali (talud) dan sloof gudang, termasuk alas pagar','Pondasi dan angkur crane (crane menyusul)','Timbunan tanah ± 1 m dipadatkan']},
-  2:{judul:'Tahap 2 · Lantai, kolom beton dan dinding',isi:['Drainase bawah lantai','Lantai gudang cor 20 cm di atas lapis agregat','Cor jalan keluar-masuk truk 7 × 28 m','Kolom beton 350×500, balok kepala, lintel, ring dan praktis','Dinding bata, kisi ventilasi dan pintu gudang']},
-  3:{judul:'Tahap 3 · Atap baja',isi:['Rafter WF 298×149, gording C150, ikatan angin','Dinding atas (gevel)','Talang dan pipa air hujan','Aluminium foil dan atap galvalum 0,35','Kanopi rangka hollow di pintu masuk']},
-  4:{judul:'Tahap 4 · Bangunan penunjang dan halaman',isi:['Kantor dan ruang tamu (struktur disiapkan 2 lantai), blok depan','Pos jaga, mushola, KM dan tempat wudhu','Sanitair dan air','Paving halaman','Pagar dan portal']},
+  1:{judul:'Tahap 1 · Persiapan, pondasi dan timbunan',isi:['Pengukuran, bouwplank, pengeringan sawah','Pondasi telapak (cakar ayam), pedestal, stek kolom dan dowel','Pondasi batu kali (talud) dan sloof gudang 150 × 200','Timbunan tanah ± 1 m dipadatkan']},
+  2:{judul:'Tahap 2 · Lantai, kolom beton dan dinding',isi:['Pondasi & angkur crane, pondasi kolom dinding depan-belakang (sebelum lantai)','Drainase bawah lantai','Lantai gudang cor 15 cm di atas lapis agregat','Cor jalan keluar-masuk truk 7 × 28 m','Kolom beton 350×500, balok kepala, lintel, ring dan praktis','Dinding batako ekspos, kisi ventilasi dan pintu gudang 6 × 4 m']},
+  3:{judul:'Tahap 3 · Atap baja',isi:['Rafter IWF 250, gording C150, ikatan angin','Dinding atas (gevel)','Talang dan pipa air hujan','Aluminium foil dan atap galvalum 0,30','Kanopi rangka hollow di pintu masuk']},
+  4:{judul:'Tahap 4 · Bangunan penunjang dan halaman',isi:['Kantor dan ruang tamu (struktur disiapkan 2 lantai), blok depan','Mushola dan tempat wudhu','Sanitair dan air','Paving halaman','Pagar dan portal']},
   5:{judul:'Bangunan selesai 4 tahap',isi:['Seluruh pekerjaan tahap 1 sampai 4','Pilih angka tahap untuk melihat urutannya','Ketuk bagian mana saja untuk melihat namanya']},
-  6:{judul:'Menyusul · di luar 4 tahap',isi:['Crane 5 t: kolom baja sendiri, runway dan jembatan','Lantai 2 kantor','Atap gudang disembunyikan agar crane terlihat']}};
+  6:{judul:'Menyusul · di luar 4 tahap',isi:['Crane 5 t: kolom baja sendiri, runway dan jembatan','Lantai 2 kantor','Pos jaga dan KM','Atap gudang disembunyikan agar crane terlihat']}};
 // [tahap, judul, titik model: x lebar, y panjang, z tinggi]
 const LABEL = [
-  [1,'telapak','Telapak (cakar ayam), dasar -2,00',[1.2,10,-1.75]],[1,'besi1','Stek kolom 12D16',[.35,15,1.9]],[1,'batukali','Pondasi batu kali',[.2,30,-.8]],[1,'sloof','Sloof 200×300',[.05,42,-.2]],[1,'angkur','Angkur pondasi crane',[9,20,.2]],[1,'urugan','Timbunan padat',[9,50,-.35]],
-  [2,'lantai','Lantai cor 20 cm',[9,40,0]],[2,'kolom','Kolom beton 350×500',[.3,25,4]],[2,'balok','Balok kepala 200×350',[.45,40,6.8]],[2,'balok','Lintel pintu 300×500',[14,0,5.55]],[2,'dinding','Dinding bata',[0,52,3]],[2,'jalan','Cor jalan truk',[14.4,-15,-.15]],
-  [3,'baja','Rafter WF 298×149',[4.5,.3,8.2]],[3,'gording','Gording C150',[14.8,37.5,8.2]],[3,'talang','Talang',[.2,12,7.3]],[3,'atap','Atap galvalum 0,35',[13,25,8.5]],[3,'kanopi','Kanopi hollow',[12,-2,6]],
-  [4,'kantor','Kantor dan ruang tamu',[3,-4,3.6]],[4,'penunjang','Pos jaga dan mushola',[6,-24,3.4]],[4,'halaman','Paving halaman',[14,-19,-.2]],[4,'pagar','Pagar dan portal',[5,-26,4.2]],
+  [1,'telapak','Telapak (cakar ayam), dasar -2,00',[1.2,10,-1.75]],[1,'besi1','Stek kolom 12D16',[.35,15,1.9]],[1,'batukali','Pondasi batu kali',[.2,30,-.8]],[1,'sloof','Sloof 150×200',[.05,42,-.15]],[2,'angkur2','Angkur pondasi crane',[9,20,.2]],[1,'urugan','Timbunan padat',[9,50,-.35]],
+  [2,'lantai','Lantai cor 15 cm',[9,40,0]],[2,'kolom','Kolom beton 350×500',[.3,25,4]],[2,'balok','Balok kepala 200×350',[.45,40,6.8]],[2,'balok','Lintel pintu 300×500',[14,0,5.55]],[2,'dinding','Dinding batako ekspos',[0,52,3]],[2,'jalan','Cor jalan truk',[14.4,-15,-.15]],
+  [3,'baja','Rafter IWF 250',[4.5,.3,8.2]],[3,'gording','Gording C150',[14.8,37.5,8.2]],[3,'talang','Talang',[.2,12,7.3]],[3,'atap','Atap galvalum 0,30',[13,25,8.5]],[3,'kanopi','Kanopi hollow',[12,-2,6]],
+  [4,'kantor','Kantor dan ruang tamu',[3,-4,3.6]],[4,'penunjang','Mushola dan tempat wudhu',[2,-24,3.4]],[4,'halaman','Paving halaman',[14,-19,-.2]],[4,'pagar','Pagar dan portal',[5,-26,4.2]],
   [6,'crane','Crane 5 t',[9,22.5,5.6]],[6,'kantor2','Lantai 2 kantor',[3,-4,7.8]]];
-const LABEL_SELESAI = ['Rafter WF 298×149','Atap galvalum 0,35','Dinding bata','Kantor dan ruang tamu','Pos jaga dan mushola','Pagar dan portal','Kanopi hollow','Cor jalan truk'];
-const BETON = ['urugan','telapak','pedestal','sloof','batukali','agregat','lantai','jalan','kolom','balok','kantor','dinding','praktis','lantaikerja'];
+const LABEL_SELESAI = ['Rafter IWF 250','Atap galvalum 0,30','Dinding batako ekspos','Kantor dan ruang tamu','Mushola dan tempat wudhu','Pagar dan portal','Kanopi hollow','Cor jalan truk'];
+const BETON = ['urugan','telapak','pedestal','telapak2','pedestal2','sloof','batukali','agregat','lantai','jalan','kolom','balok','kantor','dinding','praktis','lantaikerja'];
 const BESI = ['besi1','besi2','besi4'];
 const ke3 = ([x,y,z]) => new THREE.Vector3(x,z,-y);
 
