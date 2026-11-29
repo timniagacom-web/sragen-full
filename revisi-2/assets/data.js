@@ -6,7 +6,7 @@ window.PORTAL = {
   "noProyek": "GE/PNW/2026/11/012",
   "pemilik": "Bapak Agung Purwadi",
   "lokasi": "Duyungan, Sidoharjo, Kab. Sragen, Jawa Tengah",
-  "totalUnduh": "35,3 MB",
+  "totalUnduh": "35,6 MB",
   "statusList": [
    [
     "Gambar kerja",
@@ -18,7 +18,7 @@ window.PORTAL = {
    ],
    [
     "Dokumen",
-    "6 dokumen"
+    "7 dokumen"
    ],
    [
     "Revisi",
@@ -755,7 +755,8 @@ window.PORTAL = {
     "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-4.webp",
     "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-5.webp"
    ],
-   "n": 5
+   "n": 5,
+   "lipat": ""
   },
   {
    "kode": "STR-01 L",
@@ -766,7 +767,28 @@ window.PORTAL = {
    "pages": [
     "preview/laporan/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2-1.webp"
    ],
-   "n": 1
+   "n": 1,
+   "lipat": ""
+  },
+  {
+   "kode": "RAB TERAKHIR",
+   "judul": "RAB Revisi 2 terakhir: gudang 18 x 60 m + kantor (29-11)",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
+   "ukuran": "235 KB",
+   "pages": [
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-1.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-2.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-3.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-4.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-5.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-6.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-7.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-8.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-9.webp"
+   ],
+   "n": 9,
+   "lipat": ""
   },
   {
    "kode": "RAB",
@@ -785,7 +807,8 @@ window.PORTAL = {
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-8.webp",
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-9.webp"
    ],
-   "n": 9
+   "n": 9,
+   "lipat": "RAB versi lainnya"
   },
   {
    "kode": "RAB OPSI",
@@ -804,7 +827,8 @@ window.PORTAL = {
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-8.webp",
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-9.webp"
    ],
-   "n": 9
+   "n": 9,
+   "lipat": "RAB versi lainnya"
   },
   {
    "kode": "RAB HEMAT",
@@ -823,11 +847,12 @@ window.PORTAL = {
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-8.webp",
     "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-9.webp"
    ],
-   "n": 9
+   "n": 9,
+   "lipat": "RAB versi lainnya"
   },
   {
    "kode": "RAB 18x60",
-   "judul": "RAB gudang 18 x 60 m + kantor, pembagian tahap & paving (29-11)",
+   "judul": "RAB 18 x 60 m + kantor, pembagian tahap & paving (29-11d)",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola & tempat wudhu; timbunan, talud batu kali dan baja + atap + talang komplit memakai harga referensi klien (asumsi termasuk foil, pipa hujan, kanopi & ereksi); Tahap 1 diringankan (sloof 150x200, bekisting batako); pondasi crane & kolom dinding depan-belakang di Tahap 2; paving masuk Tahap 4; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek.pdf",
    "ukuran": "234 KB",
@@ -842,7 +867,8 @@ window.PORTAL = {
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek-8.webp",
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek-9.webp"
    ],
-   "n": 9
+   "n": 9,
+   "lipat": "RAB versi lainnya"
   }
  ],
  "visual": [
@@ -874,7 +900,8 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "25,9 MB",
    "bytes": 27179031,
-   "cepat": true
+   "cepat": true,
+   "lipat": ""
   },
   {
    "grup": "Gambar kerja",
@@ -884,7 +911,8 @@ window.PORTAL = {
    "tipe": "DWG",
    "ukuran": "591 KB",
    "bytes": 605426,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
   },
   {
    "grup": "Gambar kerja",
@@ -894,7 +922,8 @@ window.PORTAL = {
    "tipe": "DXF",
    "ukuran": "4,2 MB",
    "bytes": 4379921,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
   },
   {
    "grup": "Laporan",
@@ -904,7 +933,8 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "118 KB",
    "bytes": 120827,
-   "cepat": true
+   "cepat": true,
+   "lipat": ""
   },
   {
    "grup": "Laporan",
@@ -914,7 +944,30 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "20 KB",
    "bytes": 20015,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB Revisi 2 terakhir (29-11) — PDF",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
+   "tipe": "PDF",
+   "ukuran": "235 KB",
+   "bytes": 240171,
+   "cepat": true,
+   "lipat": ""
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB Revisi 2 terakhir (29-11) — Excel berformula",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.xlsx",
+   "tipe": "XLSX",
+   "ukuran": "24 KB",
+   "bytes": 24445,
+   "cepat": false,
+   "lipat": ""
   },
   {
    "grup": "RAB",
@@ -924,7 +977,8 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "260 KB",
    "bytes": 265935,
-   "cepat": true
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
@@ -934,7 +988,8 @@ window.PORTAL = {
    "tipe": "XLSX",
    "ukuran": "25 KB",
    "bytes": 25365,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
@@ -944,7 +999,8 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "261 KB",
    "bytes": 267235,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
@@ -954,7 +1010,8 @@ window.PORTAL = {
    "tipe": "XLSX",
    "ukuran": "25 KB",
    "bytes": 25710,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
@@ -964,7 +1021,8 @@ window.PORTAL = {
    "tipe": "PDF",
    "ukuran": "261 KB",
    "bytes": 266763,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
@@ -974,27 +1032,30 @@ window.PORTAL = {
    "tipe": "XLSX",
    "ukuran": "25 KB",
    "bytes": 25815,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
-   "nama": "RAB gudang 18 x 60 m (29-11) — PDF",
+   "nama": "RAB gudang 18 x 60 m (29-11d) — PDF",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola & tempat wudhu; timbunan, talud batu kali dan baja + atap + talang komplit memakai harga referensi klien (asumsi termasuk foil, pipa hujan, kanopi & ereksi); Tahap 1 diringankan (sloof 150x200, bekisting batako); pondasi crane & kolom dinding depan-belakang di Tahap 2; paving masuk Tahap 4; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek.pdf",
    "tipe": "PDF",
    "ukuran": "234 KB",
    "bytes": 239643,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "RAB",
-   "nama": "RAB gudang 18 x 60 m (29-11) — Excel berformula",
+   "nama": "RAB gudang 18 x 60 m (29-11d) — Excel berformula",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola & tempat wudhu; timbunan, talud batu kali dan baja + atap + talang komplit memakai harga referensi klien (asumsi termasuk foil, pipa hujan, kanopi & ereksi); Tahap 1 diringankan (sloof 150x200, bekisting batako); pondasi crane & kolom dinding depan-belakang di Tahap 2; paving masuk Tahap 4; pos jaga & KM menyusul",
    "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek.xlsx",
    "tipe": "XLSX",
    "ukuran": "24 KB",
    "bytes": 24322,
-   "cepat": false
+   "cepat": false,
+   "lipat": "RAB versi lainnya"
   },
   {
    "grup": "Model BIM",
@@ -1004,7 +1065,8 @@ window.PORTAL = {
    "tipe": "IFC",
    "ukuran": "2,8 MB",
    "bytes": 2987800,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
   },
   {
    "grup": "Visual",
@@ -1014,7 +1076,8 @@ window.PORTAL = {
    "tipe": "WEBP",
    "ukuran": "373 KB",
    "bytes": 381716,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
   },
   {
    "grup": "Visual",
@@ -1024,7 +1087,8 @@ window.PORTAL = {
    "tipe": "WEBP",
    "ukuran": "234 KB",
    "bytes": 239692,
-   "cepat": false
+   "cepat": false,
+   "lipat": ""
   }
  ]
 };

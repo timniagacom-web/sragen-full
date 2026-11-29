@@ -169,7 +169,8 @@
   /* ------------------------------------------------------------------ laporan */
   function renderReports() {
     const grid = $('#reportGrid');
-    grid.innerHTML = D.laporan.map((r, i) => `
+    // dokumen ber-"lipat" (mis. versi RAB lama) dikumpulkan dalam satu kotak yang dibuka dengan klik
+    const kartu = (r, i) => `
       <article class="report">
         <div class="cover" data-report="${i}" role="button" tabindex="0" aria-label="Pratinjau ${esc(r.kode)}">
           <img src="${esc(r.pages[0])}" alt="Halaman pertama ${esc(r.kode)} — ${esc(r.judul)}" loading="lazy" decoding="async">
@@ -183,7 +184,14 @@
             <a class="btn btn-primary" href="${esc(r.file)}" download>${ICON_DL} Unduh PDF</a>
           </div>
         </div>
-      </article>`).join('');
+      </article>`;
+    const utama = [], lipat = new Map();
+    D.laporan.forEach((r, i) => { if (r.lipat) { if (!lipat.has(r.lipat)) lipat.set(r.lipat, []); lipat.get(r.lipat).push(i); } else utama.push(i); });
+    grid.innerHTML = utama.map((i) => kartu(D.laporan[i], i)).join('') + [...lipat].map(([nama, idx]) => `
+      <details class="more-docs">
+        <summary><span>${esc(nama)}</span><small>${idx.length} dokumen · klik untuk membuka</small></summary>
+        <div class="reports">${idx.map((i) => kartu(D.laporan[i], i)).join('')}</div>
+      </details>`).join('');
 
     grid.addEventListener('click', (e) => {
       const t = e.target.closest('[data-report]');
@@ -196,7 +204,7 @@
       }
     });
 
-    const work = D.unduhan.filter((u) => u.tipe === 'XLSX');
+    const work = D.unduhan.filter((u) => u.tipe === 'XLSX' && !u.lipat);
     $('#workFiles').innerHTML = work.map((u) =>
       `<a class="btn btn-quiet" href="${esc(u.file)}" download>${ICON_DL} ${esc(u.tipe === 'XLSX' ? u.nama.split('—')[0].trim() : u.nama)}</a>`).join('');
     if (work.length) $('#workFilesNote').textContent = work.map((u) => `${u.nama} — ${u.ukuran}`).join(' · ');
@@ -257,10 +265,17 @@
     const body = $('#dlBody');
     let last = '';
     const rows = [];
-    D.unduhan.forEach((u) => {
-      if (u.grup !== last) { rows.push(`<tr class="grp"><td colspan="4">${esc(u.grup)}</td></tr>`); last = u.grup; }
+    const urut = D.unduhan.filter((u) => !u.lipat).concat(D.unduhan.filter((u) => u.lipat));
+    urut.forEach((u) => {
+      const g = u.lipat || u.grup;
+      if (g !== last) {
+        rows.push(u.lipat
+          ? `<tr class="grp lipat-head"><td colspan="4"><button type="button" class="lipat-btn" data-lipat="${esc(u.lipat)}" aria-expanded="false">${esc(u.lipat)} <small>(klik untuk membuka)</small></button></td></tr>`
+          : `<tr class="grp"><td colspan="4">${esc(g)}</td></tr>`);
+        last = g;
+      }
       const cls = String(u.tipe || '').toLowerCase().replace(/[^a-z]/g, '');
-      rows.push(`<tr>
+      rows.push(`<tr${u.lipat ? ` class="lipat-row" data-lipat="${esc(u.lipat)}" hidden` : ''}>
         <td class="name">${esc(u.nama)}<small>${esc(u.ket)}</small></td>
         <td class="fmt"><span class="tag ${cls}">${esc(u.tipe)}</span></td>
         <td class="size">${esc(u.ukuran)}</td>
@@ -269,6 +284,12 @@
     });
     rows.push(`<tr class="total"><td>Total</td><td></td><td class="size" id="totalUnduh">${esc(D.meta.totalUnduh)}</td><td></td></tr>`);
     body.innerHTML = rows.join('');
+    body.addEventListener('click', (e) => {
+      const b = e.target.closest('.lipat-btn'); if (!b) return;
+      const buka = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(buka));
+      body.querySelectorAll('tr.lipat-row').forEach((tr) => { if (tr.dataset.lipat === b.dataset.lipat) tr.hidden = !buka; });
+    });
   }
 
   /* ------------------------------------------------------------------ navigasi aktif + hash */

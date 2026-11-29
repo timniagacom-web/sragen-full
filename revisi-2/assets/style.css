@@ -291,3 +291,16 @@ footer .stamp{font-size:.78rem; color:#98a2b3; text-align:right}
   section{break-inside:avoid; padding:1rem 0}
   a[href]::after{content:""}
 }
+
+/* dokumen dilipat (versi lain) */
+.more-docs{grid-column:1/-1; background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:0}
+.more-docs>summary{cursor:pointer; list-style:none; padding:1rem 1.15rem; display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem .8rem; font-weight:700}
+.more-docs>summary::-webkit-details-marker{display:none}
+.more-docs>summary::before{content:'▸'; color:var(--accent); transition:transform .2s}
+.more-docs[open]>summary::before{transform:rotate(90deg)}
+.more-docs>summary small{font-weight:400; color:var(--muted); font-size:.84rem}
+.more-docs>.reports{padding:0 1.15rem 1.15rem}
+.lipat-btn{all:unset; cursor:pointer; font:inherit; font-weight:inherit}
+.lipat-btn::before{content:'▸ '; color:var(--accent)}
+.lipat-btn[aria-expanded="true"]::before{content:'▾ '}
+.lipat-btn small{font-weight:400; opacity:.75}
