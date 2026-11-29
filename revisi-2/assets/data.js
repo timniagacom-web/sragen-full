@@ -1,12 +1,12 @@
 window.PORTAL = {
  "meta": {
   "judul": "Gudang / Workshop Sragen",
-  "revisi": "2",
-  "tanggal": "28 November 2026",
+  "revisi": "2.1",
+  "tanggal": "29 November 2026",
   "noProyek": "GE/PNW/2026/11/012",
   "pemilik": "Bapak Agung Purwadi",
   "lokasi": "Duyungan, Sidoharjo, Kab. Sragen, Jawa Tengah",
-  "totalUnduh": "35,8 MB",
+  "totalUnduh": "36,9 MB",
   "statusList": [
    [
     "Gambar kerja",
@@ -18,11 +18,11 @@ window.PORTAL = {
    ],
    [
     "Dokumen",
-    "8 dokumen"
+    "9 dokumen"
    ],
    [
     "Revisi",
-    "1 → 2 (28-11-2026)"
+    "2 → 2.1 (29-11-2026)"
    ],
    [
     "Tahapan",
@@ -40,11 +40,11 @@ window.PORTAL = {
    ],
    [
     "Tanggal dokumen",
-    "28 November 2026"
+    "29 November 2026"
    ],
    [
     "Revisi",
-    "2 — kolom beton, pembangunan 4 tahap"
+    "2.1 — kolom beton, 4 tahap, sinkron RAB 29-11"
    ]
   ],
   "angka": [
@@ -65,18 +65,18 @@ window.PORTAL = {
    },
    {
     "label": "Rafter",
-    "nilai": "WF 298",
-    "ket": "bentang bebas 18 m"
+    "nilai": "IWF 250",
+    "ket": "bentang bebas 18 m (pilihan klien)"
    },
    {
     "label": "Lantai",
-    "nilai": "20 cm",
-    "ket": "cor beton di atas agregat"
+    "nilai": "15 cm",
+    "ket": "lantai gudang & cor jalan"
    },
    {
     "label": "Gambar kerja",
     "nilai": "55 lembar",
-    "ket": "set A3 Revisi 2, 21 nomor gambar"
+    "ket": "set A3 Revisi 2.1, 21 nomor gambar"
    }
   ],
   "spesifikasi": [
@@ -86,23 +86,23 @@ window.PORTAL = {
    ],
    [
     "Rafter",
-    "Baja WF298×149×5,5×8 dengan haunch lutut 1.500, disambung ke muka kolom dengan pelat ujung dan angkur tanam."
+    "Baja IWF 250 (WF250×125×6×9) dengan haunch lutut 1.500, disambung ke muka kolom dengan pelat ujung dan angkur tanam. Dipilih klien; dihitung dengan beban air hujan PPIUG 1983, atap hanya untuk beban pemeliharaan (STR-01 bag. 5.1)."
    ],
    [
     "Pondasi",
-    "Telapak (cakar ayam) t 450, dasar −2,000; pedestal 550 × 450; pondasi batu kali (talud) di bawah sloof keliling. Tanpa balok pengikat pondasi: pelat lantai 200 + dowel D13-200 mengikat pedestal."
+    "Telapak (cakar ayam) t 450, dasar −2,000; pedestal 550 × 450; pondasi batu kali (talud) di bawah sloof keliling. Tanpa balok pengikat pondasi: pelat lantai 150 + dowel D13-200 mengikat pedestal. Sloof 150 × 200 di atas batu kali; bekisting telapak, pedestal dan sloof pasangan batako tertinggal."
    ],
    [
     "Lantai",
-    "Beton 20 cm di atas lapis agregat dan timbunan ± 1 m dipadatkan; jalan keluar-masuk truk 7 × 28 m."
+    "Beton 15 cm di atas agregat kelas A dan timbunan ± 1 m dipadatkan; forklift maks. ± 1 t. Cor jalan truk 7 × 28 m 15 cm untuk truk rencana ≤ 6 t (lalu lintas jarang)."
    ],
    [
-    "Atap",
-    "Galvalum 0,35 + aluminium foil; gording C150; talang dan pipa air hujan; kanopi rangka hollow di pintu masuk."
+    "Atap & dinding",
+    "Galvalum 0,30 + aluminium foil; gording C150; talang BJLS 1,2 dan pipa air hujan; kanopi rangka hollow di pintu masuk. Dinding gudang batako press ekspos dicat; pintu P1 6 × 4 m; pagar 2 m."
    ],
    [
     "Crane",
-    "Crane 5 t dengan kolom baja H340 sendiri; pondasi dan angkurnya dibuat di Tahap 1, kolom dan runway dipasang kemudian."
+    "Crane 5 t dengan kolom baja H340 sendiri; pedestal dan angkurnya dibuat di Tahap 2 sebelum cor lantai, kolom dan runway dipasang kemudian."
    ],
    [
     "Kantor",
@@ -116,10 +116,10 @@ window.PORTAL = {
   "perubahan": [
    "Kolom portal gudang diganti beton bertulang; atap tetap rangka baja WF.",
    "Tidak ada kolom tengah: semua portal bentang bebas 18 m.",
-   "Crane dipisah dengan kolom baja sendiri, dipasang setelah 4 tahap; pondasinya dibuat di Tahap 1.",
-   "Lantai gudang 20 cm dan cor jalan keluar-masuk truk.",
+   "Crane dipisah dengan kolom baja sendiri, dipasang setelah 4 tahap; pedestal dan angkurnya dibuat di Tahap 2 sebelum cor lantai.",
+   "Revisi 2.1 (sinkron RAB 29-11): rafter IWF 250, galvalum 0,30, dinding batako ekspos, lantai & cor jalan 15 cm, sloof 150 × 200, talang 1,2 mm, pagar 2 m, pintu 6 × 4 m, bekisting batako tertinggal.",
    "Pembangunan dibagi 4 tahap; lembar T-101 s.d. T-104 dan kolom TAHAP di setiap kop gambar.",
-   "Dokumen baru: gambar kerja A3 Revisi 2 (55 lembar), STR-01 Revisi 2, RAB bertahap, model BIM Revisi 2, model 3D per tahap dan video."
+   "Dokumen: gambar kerja A3 Revisi 2.1 (55 lembar), STR-01 Revisi 2.1, RAB terakhir (29-11). Model BIM, model 3D per tahap dan video masih ilustrasi Revisi 2."
   ],
   "catatanUnduhan": "Gambar berstatus koordinasi: dimensi dalam mm, elevasi dalam m terhadap ±0,000 (lantai workshop). Jangan mengukur dari gambar — baca bersama G-001 dan STR-01."
  },
@@ -131,8 +131,8 @@ window.PORTAL = {
   "Plumbing"
  ],
  "lembarUnduh": {
-  "file": "files/gambar-kerja-a3-rev2.pdf",
-  "label": "Unduh PDF A3 Revisi 2"
+  "file": "files/gambar-kerja-a3-rev2-1.pdf",
+  "label": "Unduh PDF A3 Revisi 2.1"
  },
  "sheets": [
   {
@@ -763,6 +763,23 @@ window.PORTAL = {
    "lipat": ""
   },
   {
+   "kode": "STR-01",
+   "judul": "Perhitungan struktur Revisi 2.1 (sinkron RAB)",
+   "ket": "Rafter IWF 250, kolom & pondasi, lantai & cor jalan 15 cm (batas kendaraan), sloof 150 × 200, kantor 2 lantai, sambungan antar tahap",
+   "file": "files/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen.pdf",
+   "ukuran": "145 KB",
+   "pages": [
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-1.webp",
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-2.webp",
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-3.webp",
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-4.webp",
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-5.webp",
+    "preview/laporan/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen-6.webp"
+   ],
+   "n": 6,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
    "kode": "RAB TERAKHIR",
    "judul": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 %",
    "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
@@ -914,34 +931,34 @@ window.PORTAL = {
  "unduhan": [
   {
    "grup": "Gambar kerja",
-   "nama": "Gambar kerja A3 Revisi 2 — 55 lembar",
+   "nama": "Gambar kerja A3 Revisi 2.1 — 55 lembar",
    "ket": "Siap cetak A3, lengkap",
-   "file": "files/gambar-kerja-a3-rev2.pdf",
+   "file": "files/gambar-kerja-a3-rev2-1.pdf",
    "tipe": "PDF",
-   "ukuran": "25,9 MB",
-   "bytes": 27179031,
+   "ukuran": "26,7 MB",
+   "bytes": 28029095,
    "cepat": true,
    "lipat": ""
   },
   {
    "grup": "Gambar kerja",
-   "nama": "Gambar kerja A3 Revisi 2 — DWG",
-   "ket": "Sumber CAD",
-   "file": "files/gambar-kerja-a3-rev2.dwg",
+   "nama": "Gambar kerja A3 Revisi 2.1 — DWG",
+   "ket": "Sumber CAD (AutoCAD 2018)",
+   "file": "files/gambar-kerja-a3-rev2-1.dwg",
    "tipe": "DWG",
-   "ukuran": "591 KB",
-   "bytes": 605426,
+   "ukuran": "602 KB",
+   "bytes": 616230,
    "cepat": false,
    "lipat": ""
   },
   {
    "grup": "Gambar kerja",
-   "nama": "Gambar kerja A3 Revisi 2 — DXF",
-   "ket": "Sumber CAD, format terbuka",
-   "file": "files/gambar-kerja-a3-rev2.dxf",
+   "nama": "Gambar kerja A3 Revisi 2.1 — DXF",
+   "ket": "Sumber CAD, format terbuka (buka di AutoCAD / CAD lain)",
+   "file": "files/gambar-kerja-a3-rev2-1.dxf",
    "tipe": "DXF",
    "ukuran": "4,2 MB",
-   "bytes": 4379921,
+   "bytes": 4441690,
    "cepat": false,
    "lipat": ""
   },
@@ -966,6 +983,17 @@ window.PORTAL = {
    "bytes": 24536,
    "cepat": false,
    "lipat": ""
+  },
+  {
+   "grup": "Laporan",
+   "nama": "STR-01 Perhitungan struktur Revisi 2.1 — PDF",
+   "ket": "Rafter IWF 250, kolom & pondasi, lantai & cor jalan 15 cm (batas kendaraan), sloof 150 × 200, kantor 2 lantai, sambungan antar tahap",
+   "file": "files/str-01-revisi-2.1-perhitungan-struktur-gudang-sragen.pdf",
+   "tipe": "PDF",
+   "ukuran": "145 KB",
+   "bytes": 148065,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "grup": "RAB",
