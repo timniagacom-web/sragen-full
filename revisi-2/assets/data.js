@@ -743,54 +743,6 @@ window.PORTAL = {
  ],
  "laporan": [
   {
-   "kode": "STR-01",
-   "judul": "Perhitungan struktur Revisi 2",
-   "ket": "Kolom beton, rafter WF, pondasi, kantor 2 lantai, sambungan antar tahap",
-   "file": "files/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen.pdf",
-   "ukuran": "118 KB",
-   "pages": [
-    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-1.webp",
-    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-2.webp",
-    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-3.webp",
-    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-4.webp",
-    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-5.webp"
-   ],
-   "n": 5,
-   "lipat": ""
-  },
-  {
-   "kode": "STR-01 L",
-   "judul": "Lampiran: pemeriksaan rafter IWF 250",
-   "ket": "Mengapa rafter bentang bebas 18 m memakai WF 300, bukan IWF 250",
-   "file": "files/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2.pdf",
-   "ukuran": "20 KB",
-   "pages": [
-    "preview/laporan/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2-1.webp"
-   ],
-   "n": 1,
-   "lipat": ""
-  },
-  {
-   "kode": "RAB TERAKHIR",
-   "judul": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 %",
-   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
-   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
-   "ukuran": "235 KB",
-   "pages": [
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-1.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-2.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-3.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-4.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-5.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-6.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-7.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-8.webp",
-    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-9.webp"
-   ],
-   "n": 9,
-   "lipat": ""
-  },
-  {
    "kode": "RAB TERAKHIR",
    "judul": "RAB Revisi 2 terakhir (29-11), tanpa margin (biaya langsung)",
    "ket": "Isi sama dengan RAB terakhir; harga satuan dan total = biaya langsung, belum termasuk biaya umum & keuntungan 10 %",
@@ -811,64 +763,24 @@ window.PORTAL = {
    "lipat": ""
   },
   {
-   "kode": "RAB",
-   "judul": "RAB bertahap Revisi 2 (rafter WF 300, atap 0,35)",
-   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.pdf",
-   "ukuran": "260 KB",
+   "kode": "RAB TERAKHIR",
+   "judul": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 %",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
+   "ukuran": "235 KB",
    "pages": [
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-1.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-2.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-3.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-4.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-5.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-6.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-7.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-8.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-9.webp"
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-1.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-2.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-3.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-4.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-5.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-6.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-7.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-8.webp",
+    "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek-9.webp"
    ],
    "n": 9,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "kode": "RAB OPSI",
-   "judul": "RAB opsi IWF 250 + atap 0,30 (harga beton & timbunan setempat)",
-   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.pdf",
-   "ukuran": "261 KB",
-   "pages": [
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-1.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-2.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-3.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-4.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-5.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-6.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-7.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-8.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-9.webp"
-   ],
-   "n": 9,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "kode": "RAB HEMAT",
-   "judul": "RAB paket hemat",
-   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.pdf",
-   "ukuran": "261 KB",
-   "pages": [
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-1.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-2.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-3.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-4.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-5.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-6.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-7.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-8.webp",
-    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-9.webp"
-   ],
-   "n": 9,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "kode": "RAB 18x60",
@@ -888,7 +800,95 @@ window.PORTAL = {
     "preview/laporan/rab-gudang-sragen-rev-2-18x60-kantor-29-11d-untuk-pemilik-proyek-9.webp"
    ],
    "n": 9,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "kode": "RAB HEMAT",
+   "judul": "RAB paket hemat",
+   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.pdf",
+   "ukuran": "261 KB",
+   "pages": [
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-1.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-2.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-3.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-4.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-5.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-6.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-7.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-8.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek-9.webp"
+   ],
+   "n": 9,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "kode": "RAB OPSI",
+   "judul": "RAB opsi IWF 250 + atap 0,30 (harga beton & timbunan setempat)",
+   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.pdf",
+   "ukuran": "261 KB",
+   "pages": [
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-1.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-2.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-3.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-4.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-5.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-6.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-7.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-8.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek-9.webp"
+   ],
+   "n": 9,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "kode": "RAB",
+   "judul": "RAB bertahap Revisi 2 (rafter WF 300, atap 0,35)",
+   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.pdf",
+   "ukuran": "260 KB",
+   "pages": [
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-1.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-2.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-3.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-4.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-5.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-6.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-7.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-8.webp",
+    "preview/laporan/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek-9.webp"
+   ],
+   "n": 9,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "kode": "STR-01",
+   "judul": "Perhitungan struktur Revisi 2",
+   "ket": "Kolom beton, rafter WF, pondasi, kantor 2 lantai, sambungan antar tahap",
+   "file": "files/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen.pdf",
+   "ukuran": "118 KB",
+   "pages": [
+    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-1.webp",
+    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-2.webp",
+    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-3.webp",
+    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-4.webp",
+    "preview/laporan/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen-5.webp"
+   ],
+   "n": 5,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "kode": "STR-01 L",
+   "judul": "Lampiran: pemeriksaan rafter IWF 250",
+   "ket": "Mengapa rafter bentang bebas 18 m memakai WF 300, bukan IWF 250",
+   "file": "files/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2.pdf",
+   "ukuran": "20 KB",
+   "pages": [
+    "preview/laporan/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2-1.webp"
+   ],
+   "n": 1,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   }
  ],
  "visual": [
@@ -946,50 +946,6 @@ window.PORTAL = {
    "lipat": ""
   },
   {
-   "grup": "Laporan",
-   "nama": "STR-01 — Perhitungan struktur Revisi 2",
-   "ket": "Kolom beton, rafter WF, pondasi, kantor 2 lantai, sambungan antar tahap",
-   "file": "files/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen.pdf",
-   "tipe": "PDF",
-   "ukuran": "118 KB",
-   "bytes": 120827,
-   "cepat": true,
-   "lipat": ""
-  },
-  {
-   "grup": "Laporan",
-   "nama": "STR-01 L — Lampiran: pemeriksaan rafter IWF 250",
-   "ket": "Mengapa rafter bentang bebas 18 m memakai WF 300, bukan IWF 250",
-   "file": "files/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2.pdf",
-   "tipe": "PDF",
-   "ukuran": "20 KB",
-   "bytes": 20015,
-   "cepat": false,
-   "lipat": ""
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — PDF",
-   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
-   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
-   "tipe": "PDF",
-   "ukuran": "235 KB",
-   "bytes": 240171,
-   "cepat": true,
-   "lipat": ""
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — Excel berformula",
-   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
-   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.xlsx",
-   "tipe": "XLSX",
-   "ukuran": "24 KB",
-   "bytes": 24445,
-   "cepat": false,
-   "lipat": ""
-  },
-  {
    "grup": "RAB",
    "nama": "RAB Revisi 2 terakhir (29-11), tanpa margin — PDF",
    "ket": "Isi sama dengan RAB terakhir; harga satuan dan total = biaya langsung, belum termasuk biaya umum & keuntungan 10 %",
@@ -1013,69 +969,25 @@ window.PORTAL = {
   },
   {
    "grup": "RAB",
-   "nama": "RAB bertahap Revisi 2 — PDF",
-   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.pdf",
+   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — PDF",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.pdf",
    "tipe": "PDF",
-   "ukuran": "260 KB",
-   "bytes": 265935,
+   "ukuran": "235 KB",
+   "bytes": 240171,
    "cepat": false,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "grup": "RAB",
-   "nama": "RAB bertahap Revisi 2 — Excel berformula",
-   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.xlsx",
+   "nama": "RAB Revisi 2 terakhir (29-11), termasuk margin 10 % — Excel berformula",
+   "ket": "Paket hemat 18 x 60 m + kantor & ruang tamu, mushola, tempat wudhu, pagar, portal & paving; harga referensi klien untuk timbunan, talud dan baja + atap + talang komplit; bekisting telapak, pedestal & sloof memakai pasangan batako tertinggal; pondasi crane & kolom dinding depan-belakang di Tahap 2; pos jaga & KM menyusul",
+   "file": "files/rab-gudang-sragen-rev-2-18x60-kantor-29-11e-untuk-pemilik-proyek.xlsx",
    "tipe": "XLSX",
-   "ukuran": "25 KB",
-   "bytes": 25365,
+   "ukuran": "24 KB",
+   "bytes": 24445,
    "cepat": false,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB opsi IWF 250 — PDF",
-   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.pdf",
-   "tipe": "PDF",
-   "ukuran": "261 KB",
-   "bytes": 267235,
-   "cepat": false,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB opsi IWF 250 — Excel berformula",
-   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.xlsx",
-   "tipe": "XLSX",
-   "ukuran": "25 KB",
-   "bytes": 25710,
-   "cepat": false,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB paket hemat — PDF",
-   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.pdf",
-   "tipe": "PDF",
-   "ukuran": "261 KB",
-   "bytes": 266763,
-   "cepat": false,
-   "lipat": "RAB versi lainnya"
-  },
-  {
-   "grup": "RAB",
-   "nama": "RAB paket hemat — Excel berformula",
-   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
-   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.xlsx",
-   "tipe": "XLSX",
-   "ukuran": "25 KB",
-   "bytes": 25815,
-   "cepat": false,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "grup": "RAB",
@@ -1086,7 +998,7 @@ window.PORTAL = {
    "ukuran": "234 KB",
    "bytes": 239643,
    "cepat": false,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "grup": "RAB",
@@ -1097,7 +1009,95 @@ window.PORTAL = {
    "ukuran": "24 KB",
    "bytes": 24322,
    "cepat": false,
-   "lipat": "RAB versi lainnya"
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB paket hemat — PDF",
+   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.pdf",
+   "tipe": "PDF",
+   "ukuran": "261 KB",
+   "bytes": 266763,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB paket hemat — Excel berformula",
+   "ket": "Opsi IWF 250 + dinding batako ekspos, lantai & cor jalan 15 cm, talang 1,2 mm, pagar 2 m (gambar kerja belum disesuaikan)",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-paket-hemat-untuk-pemilik-proyek.xlsx",
+   "tipe": "XLSX",
+   "ukuran": "25 KB",
+   "bytes": 25815,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB opsi IWF 250 — PDF",
+   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.pdf",
+   "tipe": "PDF",
+   "ukuran": "261 KB",
+   "bytes": 267235,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB opsi IWF 250 — Excel berformula",
+   "ket": "Rafter IWF 250, galvalum 0,30, kolom tetap 350 x 500; harga beton cor dan timbunan setempat per 28-11-2026",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-opsi-iwf-250-harga-beton-dan-timbunan-28-11-untuk-pemilik-proyek.xlsx",
+   "tipe": "XLSX",
+   "ukuran": "25 KB",
+   "bytes": 25710,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB bertahap Revisi 2 — PDF",
+   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.pdf",
+   "tipe": "PDF",
+   "ukuran": "260 KB",
+   "bytes": 265935,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "RAB",
+   "nama": "RAB bertahap Revisi 2 — Excel berformula",
+   "ket": "Rekap dan rincian per tahap (4 tahap), harga satuan pasar Sragen, belum termasuk PPN",
+   "file": "files/rab-bertahap-gudang-sragen-revisi-2-untuk-pemilik-proyek.xlsx",
+   "tipe": "XLSX",
+   "ukuran": "25 KB",
+   "bytes": 25365,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "Laporan",
+   "nama": "STR-01 — Perhitungan struktur Revisi 2",
+   "ket": "Kolom beton, rafter WF, pondasi, kantor 2 lantai, sambungan antar tahap",
+   "file": "files/str-01-revisi-2-perhitungan-struktur-kolom-beton-gudang-sragen.pdf",
+   "tipe": "PDF",
+   "ukuran": "118 KB",
+   "bytes": 120827,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
+  },
+  {
+   "grup": "Laporan",
+   "nama": "STR-01 L — Lampiran: pemeriksaan rafter IWF 250",
+   "ket": "Mengapa rafter bentang bebas 18 m memakai WF 300, bukan IWF 250",
+   "file": "files/str-01-lampiran-pemeriksaan-rafter-iwf-250-gudang-sragen-revisi-2.pdf",
+   "tipe": "PDF",
+   "ukuran": "20 KB",
+   "bytes": 20015,
+   "cepat": false,
+   "lipat": "RAB versi lainnya & perhitungan struktur"
   },
   {
    "grup": "Model BIM",
